@@ -8,7 +8,7 @@ pipeline {
  stage('Checkout') {
  steps {
  git branch: 'main',
- url: 'https://github.com/sindhu-333/devop5.git'
+ url: 'https://github.com/sindhu-333/d5.git'
  }
  }
  stage('Build Application') {
